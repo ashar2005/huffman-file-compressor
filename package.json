@@ -1,0 +1,28 @@
+{
+  "name": "huffan-file-compressor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashar2005/huffman-file-compressor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ashar2005/huffman-file-compressor/issues"
+  },
+  "homepage": "https://github.com/ashar2005/huffman-file-compressor#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "jszip": "^3.10.2"
+  }
+}
